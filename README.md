@@ -1,6 +1,11 @@
+| :exclamation:  This is a proof of concept tool. Information has not been verified and is only to demonstrate and develop tool functionality :exclamation: |
+|----------------------------------------------|
+
 # Federated Research Networks — Interactive Map
 
-An interactive map of UK Trusted Research Environments (TREs) and their federation memberships, built as a single self-contained HTML file.
+This is an interactive map of UK Trusted Research Environments (TREs) and their federation memberships. This tool is designed to support:
+- **Researchers** to explore what existing federations they can engage to conduct their research and understand what analyses are possible
+- **TRE operators** to understand the landscape of existing federations and review interoperability requirements to join a federation
 
 ## Live site
 
@@ -9,7 +14,7 @@ Hosted via GitHub Pages at:
 
 ---
 
-## What it does
+## Features
 
 - **Map view** — click any region (England EERs, Scotland, Wales, Northern Ireland constituencies) to see which TREs operate there
 - **TRE detail panel** — select a TRE node or a region row to see federation membership, computational patterns, egress inspection model, and interface standard

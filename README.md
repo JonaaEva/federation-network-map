@@ -98,7 +98,7 @@ To add a new federation, add an entry to `const FEDERATION_INFO = {...}` with a 
 
 ## Geography
 
-The map uses inline TopoJSON derived from ONS boundary data available (here)[https://martinjc.github.io/UK-GeoJSON/]:
+The map uses inline TopoJSON derived from ONS boundary data available [here](https://martinjc.github.io/UK-GeoJSON/):
 
 | File origin | Coverage |
 |-------------|----------|
